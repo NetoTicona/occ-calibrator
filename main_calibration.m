@@ -15,8 +15,8 @@ RUTA_MASKS  = 'masks';
 MORPH_KERNEL = [9, 9];   % Tamaño del filtro de limpieza
 UMBRAL_RATIO = 0.5;      % Umbral relativo (50% del máximo)
 
-% --- Dimensiones Físicas del Celular (Honor X6 según tu chat anterior) ---
-ANCHO_REAL_M = 0.151;    % Metros
+% --- Dimensiones Físicas del Celular s31 ---
+ANCHO_REAL_M = 0.142;    % Metros
 ALTO_REAL_M  = 0.066;    % Metros
 AREA_REAL_M2 = ANCHO_REAL_M * ALTO_REAL_M;
 
